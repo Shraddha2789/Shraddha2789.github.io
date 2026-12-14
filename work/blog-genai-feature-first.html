@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Which GenAI Feature Do You Build First? · Shraddha Singh</title>
-  <meta name="description" content="When a $10M program wanted AI in the contact center, the most-requested feature had the highest failure cost. Here's the risk-adjusted framework I used to sequence 10+ GenAI features — and why I argued against the headline feature in Sprint 1."/>
+  <title>How to prioritize GenAI features: a risk framework · Shraddha Singh</title>
+  <meta name="description" content="A risk-adjusted framework for sequencing GenAI features by failure cost, not hype, and why the most-requested AI feature should not ship first. For PMs."/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
   <style>
     :root{
@@ -151,13 +151,13 @@
     <span class="ah-dot"></span>
     <span class="material-symbols-outlined" style="font-size:12px;vertical-align:-2px;opacity:.6;">schedule</span> <span class="ah-read">8 min read</span>
   </div>
-  <h1>Which GenAI Feature Do You Build First?</h1>
+  <h1>Which GenAI feature do you build first?</h1>
   <p class="article-sub">The client wanted AI in the contact center. They had a list of 10+ ideas and a strong opinion about which one to ship first. That opinion was wrong — and the framework that changed their mind is the one I now use on every AI roadmap.</p>
 </div>
 
 <div class="article-body">
 
-  <p class="body-text">When I joined a $10M GenAI transformation program at Deloitte Digital, the client brief was three words: "AI in the contact center." That's it. No feature spec. No success criteria. Just a category and a budget.</p>
+  <p class="body-text">When I joined a $10M GenAI transformation program as a product consultant, the client brief was three words: "AI in the contact center." That's it. No feature spec. No success criteria. Just a category and a budget.</p>
 
   <p class="body-text">The client — a major US health insurer with 2,000+ agents and roughly a million customer interactions per year — had been briefed on what GenAI could do. They were excited about one feature in particular: a real-time AI assistant that would listen to live customer calls and whisper the right answers to agents in real time. They had seen a demo. They expected it in Sprint 1.</p>
 
@@ -215,12 +215,12 @@
 
   <p class="body-text">Only after answering all four do you have enough information to sequence the feature correctly.</p>
 
-  <h2>Applied to the HCSC Roadmap</h2>
+  <h2>Applied to a Real Roadmap</h2>
 
   <p class="body-text">Here's how those four questions changed the priority order for this specific program. The left column is what stakeholders wanted. The right column is what the framework produced.</p>
 
   <div class="matrix-block">
-    <div class="mb-header"><p>Risk-Adjusted GenAI Feature Prioritization — HCSC Contact Center</p></div>
+    <div class="mb-header"><p>Risk-Adjusted GenAI Feature Prioritization — Health Insurer Contact Center</p></div>
     <table class="mb-table">
       <thead>
         <tr>
@@ -264,7 +264,7 @@
           <td><strong>Real-time agent guidance</strong></td>
           <td>Very high — correct answers live on calls</td>
           <td><span class="risk-high">High</span> — wrong guidance during live call = compliance liability, patient harm</td>
-          <td>No — needs HCSC-specific training</td>
+          <td>No — needs client-specific training</td>
           <td><span class="p2">P2 → Phase 2</span></td>
         </tr>
       </tbody>
@@ -279,7 +279,7 @@
 
   <h2>The Conversation That Mattered</h2>
 
-  <p class="body-text">HCSC leadership had been sold on the real-time guidance vision. It was the demo they'd seen, the feature they mentioned in every planning meeting, the thing they came to the kickoff ready to build. Telling them it would not be in Phase 1 required a specific kind of argument.</p>
+  <p class="body-text">The client's leadership had been sold on the real-time guidance vision. It was the demo they'd seen, the feature they mentioned in every planning meeting, the thing they came to the kickoff ready to build. Telling them it would not be in Phase 1 required a specific kind of argument.</p>
 
   <p class="body-text">I didn't frame it as "this feature is too risky." That sounds like I didn't believe in the vision. I framed it as a sequencing problem: "Let's earn the right to do the high-stakes feature by proving we can nail the low-stakes ones first."</p>
 
@@ -375,7 +375,7 @@
   <div class="related-grid">
     <a href="deloitte-genai.html" class="related-card">
       <div class="rc-type">Case Study</div>
-      <div class="rc-title">Full story: the Deloitte GenAI program — discovery, delivery, and what 78% acceptance rate meant</div>
+      <div class="rc-title">Full story: the healthcare GenAI program — discovery, delivery, and what 78% acceptance rate meant</div>
     </a>
     <a href="blog-wrong-metric.html" class="related-card">
       <div class="rc-type">PM Writing</div>
